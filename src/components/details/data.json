@@ -1,0 +1,766 @@
+{
+    "modelGroups": [
+      {
+        "modelNames": ["GS D1", "GS 8700D1"],
+        "content": [
+          {
+            "title": {
+              "en": "Thread Cutter",
+              "cn": "线切刀",
+              "ko": "실 절단기"
+            },
+            "description": {
+              "en": "The integrated small knife is useful for manually cutting the thread at the end of the seam.",
+              "cn": "集成的小刀对于手动切割缝纫末端的线非常有用。",
+              "ko": "통합된 작은 칼은 재봉이 끝날 때 실을 수동으로 자르는 데 유용합니다."
+            },
+            "image": "feature1D1.png"
+          },
+          {
+            "title": {
+              "en": "Integrated Keys",
+              "cn": "集成按键",
+              "ko": "통합 키"
+            },
+            "description": {
+              "en": "The stitch-to-stitch key is used for precision work. The LED light is integrated into the machine and is adjustable in 3 levels.",
+              "cn": "逐针缝纫键用于精密工作。LED灯集成在机器中，并且可以在3个级别调节。",
+              "ko": "스티치 투 스티치 키는 정밀 작업에 사용됩니다. LED 조명이 기계에 통합되어 있으며 3단계로 조정할 수 있습니다."
+            },
+            "image": "feature2D1.png"
+          },
+          {
+            "title": {
+              "en": "Integrated Bobbin Winder",
+              "cn": "集成梭芯绕线器",
+              "ko": "통합 보빈 와인더"
+            },
+            "description": {
+              "en": "Wind the bobbin while you are working, as soon as it is finished you will have the next one ready.",
+              "cn": "在工作时绕好梭芯，完成后你将有下一个准备好。",
+              "ko": "작업 중에 보빈을 감아두면 완료되면 다음 보빈이 준비됩니다."
+            },
+            "image": "feature3D1.png"
+          },
+          {
+            "title": {
+              "en": "Voltage Protection",
+              "cn": "电压保护",
+              "ko": "전압 보호"
+            },
+            "description": {
+              "en": "Unstable current? Don't be afraid to damage the machine. The voltage protector will monitor the range of the incoming current.",
+              "cn": "电流不稳定？不用担心损坏机器。电压保护器将监控输入电流的范围。",
+              "ko": "불안정한 전류? 기계가 손상될까 봐 두려워하지 마세요. 전압 보호 장치가 들어오는 전류의 범위를 모니터링합니다."
+            },
+            "image": "feature4D1.png"
+          },
+          {
+            "title": {
+              "en": "Light/Heavy",
+              "cn": "轻/重",
+              "ko": "경량/중량"
+            },
+            "description": {
+              "en": "The machine can sew from light to heavy material, adapting to all types of clothing. Also for very heavy work the H model is available.",
+              "cn": "机器可以缝制从轻到重的材料，适应各种类型的服装。对于非常重的工作，还提供H型号。",
+              "ko": "기계는 가벼운 소재에서 무거운 소재까지 모든 종류의 의류에 적응하여 봉제할 수 있습니다. 매우 무거운 작업을 위해 H 모델도 사용할 수 있습니다."
+            },
+            "image": "feature5D1.png"
+          }
+        ]
+      },
+
+
+
+
+{
+        "modelNames": ["GS D-A3/D-A4"],
+        "content": [
+          {
+            "title": {
+              "en": "Automatic Thread Trimmer",
+              "cn": "自动剪线",
+              "ko": "자동 실사절기"
+            },
+            "description": {
+              "en": " Enhances productivity by automatically cutting threads at the end of sewing, minimizing manual intervention.",
+              "cn": "通过在缝纫结束时自动剪线来提高生产效率，最大限度地减少手动干预。",
+              "ko": "재봉 종료 시 자동으로 실을 절단하여 수작업을 최소화하여 생산성을 향상시킵니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Auto Reverse Function",
+              "cn": "自动反转功能",
+              "ko": "자동 반전 기능"
+            },
+            "description": {
+              "en": " Facilitates easy backstitching to reinforce seams, ensuring durability of the stitches.",
+              "cn": "便于轻松倒缝以加固接缝，确保缝线的耐用性。",
+              "ko": "쉽게 백스티칭하여 솔기를 강화하고 스티치의 내구성을 보장합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Automatic Stitch Programming",
+              "cn": "自动针迹编程",
+              "ko": "자동 스티치 프로그래밍"
+            },
+            "description": {
+              "en": " Allows users to set and store specific stitch patterns, ensuring consistency across multiple sewing projects.",
+              "cn": "允许用户设置和存储特定的针迹图案，确保多个缝纫项目的一致性。",
+              "ko": "사용자가 특정 스티치 패턴을 설정하고 저장할 수 있어 여러 재봉 프로젝트에서 일관성을 보장할 수 있습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Auto Presser Foot Lifter",
+              "cn": "自动抬压脚",
+              "ko": "자동 노루발 리프터"
+            },
+            "description": {
+              "en": "Automatically lifts the presser foot after sewing, streamlining the sewing process and reducing manual effort.",
+              "cn": "缝纫后自动抬起压脚，简化缝纫过程并减少人工操作。",
+              "ko": "재봉 후 노루발을 자동으로 올려 재봉 과정을 간소화하고 수작업을 줄입니다."
+            },
+            "image": "feature5.png"
+          }
+        ]
+      },
+
+
+
+      {
+        "modelNames": ["GS D7/D7X"],
+        "content": [
+          {
+            "title": {
+              "en": "New Generation Single and Double Stepping Motors",
+              "cn": "新一代单双步进电机",
+              "ko": "차세대 단일 및 이중 스테핑 모터"
+            },
+            "description": {
+              "en": " Enhances sewing precision and versatility, accommodating a wide range of sewing applications",
+              "cn": "提高缝纫精度和多功能性，适应各种缝纫应用",
+              "ko": "다양한 재봉 응용 분야를 수용하여 재봉 정밀도와 다양성을 향상시킵니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Sealed Oil Tank",
+              "cn": "密封油罐",
+              "ko": "밀봉된 오일탱크"
+            },
+            "description": {
+              "en": " Prevents oil leakage and contamination, ensuring cleaner operation and reducing maintenance needs.",
+              "cn": "防止漏油和污染，确保更清洁的操作并减少维护需求。",
+              "ko": "오일 누출 및 오염을 방지하여 보다 깨끗한 작동을 보장하고 유지 관리 필요성을 줄입니다."
+            },
+            "image": "featureC11.png"
+          },
+
+          {
+            "title": {
+              "en": "Double Cutter (<3mm Optional)",
+              "cn": "双刀（<3mm可选）",
+              "ko": "더블 커터(<3mm 옵션)"
+            },
+            "description": {
+              "en": "Provides efficient thread trimming with an optional double cutter feature, suitable for various sewing requirements.",
+              "cn": "通过可选的双切刀功能提供高效的剪线功能，适合各种缝纫要求。",
+              "ko": "다양한 재봉 요구 사항에 적합한 이중 절단기 옵션 기능으로 효율적인 실 정돈을 제공합니다."
+            },
+            "image": "featureC9.png"
+          },
+          {
+            "title": {
+              "en": "Electronic Thread Trimmer",
+              "cn": "电子剪线器",
+              "ko": "전자사절기"
+            },
+            "description": {
+              "en": "Delivers accurate and automated thread cutting, streamlining the sewing process.",
+              "cn": "提供准确和自动化的剪线，简化缝纫过程。",
+              "ko": "정확하고 자동화된 실 자르기를 제공하여 재봉 과정을 간소화합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Electronic Back-Tack Function",
+              "cn": "电子倒缝功能",
+              "ko": "전자 백택 기능"
+            },
+            "description": {
+              "en": "Automates reinforcement of stitches, enhancing the strength and durability of seams.",
+              "cn": "自动加固缝线，提高接缝的强度和耐用性。",
+              "ko": "스티치 강화를 자동화하여 솔기의 강도와 내구성을 향상시킵니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Computerized Stitch Length Adjustment",
+              "cn": "电脑线迹长度调整",
+              "ko": "전산화된 스티치 길이 조정"
+            },
+            "description": {
+              "en": "  Allows precise control over stitch length via a digital interface, ensuring consistency and accuracy.",
+              "cn": "允许通过数字接口精确控制针迹长度，确保一致性和准确性。",
+              "ko": "디지털 인터페이스를 통해 스티치 길이를 정밀하게 제어할 수 있어 일관성과 정확성이 보장됩니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Electronic Stitch Programming",
+              "cn": "电子缝纫编程",
+              "ko": "전자 스티치 프로그래밍"
+            },
+            "description": {
+              "en": "  Enables setting and saving of custom stitch patterns, offering flexibility for different sewing projects.",
+              "cn": "可以设置和保存自定义针迹图案，为不同的缝纫项目提供灵活性。",
+              "ko": "맞춤형 스티치 패턴을 설정하고 저장할 수 있어 다양한 재봉 프로젝트에 유연성을 제공합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Electronic Presser Foot Lifter",
+              "cn": "电子抬压脚装置",
+              "ko": "전자 노루발 리프터"
+            },
+            "description": {
+              "en": " Automates the lifting of the presser foot, improving workflow efficiency.",
+              "cn": "自动提升压脚，提高工作流程效率。",
+              "ko": "노루발 리프팅을 자동화하여 작업 흐름 효율성을 향상시킵니다."
+            }
+          },
+          {
+            "title": {
+              "en": "9 In-built Stitch Designs",
+              "cn": "9 种内置缝合设计",
+              "ko": "9가지 내장 스티치 디자인"
+            },
+            "description": {
+              "en": " Offers a variety of pre-set stitch patterns, providing creative options for decorative and functional sewing",
+              "cn": "提供多种预设针迹图案，为装饰性和功能性缝纫提供创意选择。",
+              "ko": "미리 설정된 다양한 스티치 패턴을 제공하여 장식적이고 기능적인 재봉을 위한 창의적인 옵션을 제공합니다."
+            },
+            "image": "featureC8.png"
+          }
+        ]
+      },
+
+
+      {
+        "modelNames": ["GS D2"],
+        "content": [
+          {
+            "title": {
+              "en": "Automatic Thread Trimmer",
+              "cn": "自动剪线",
+              "ko": "자동 실사절기"
+            },
+            "description": {
+              "en": "This feature allows the machine to cut threads automatically at the end of each seam, enhancing efficiency and reducing manual effort.",
+              "cn": "此功能允许机器在每个接缝末端自动剪线，从而提高效率并减少手动工作量。",
+              "ko": "이 기능을 사용하면 기계가 각 솔기 끝에서 자동으로 실을 자르므로 효율성이 향상되고 수동 작업이 줄어듭니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Built-In LED Light",
+              "cn": "内置 LED 灯",
+              "ko": "내장 LED 조명"
+            },
+            "description": {
+              "en": " Provides clear illumination of the sewing area, ensuring better visibility and precision, especially in low-light conditions.",
+              "cn": "为缝纫区域提供清晰的照明，确保更好的可视性和精度，特别是在弱光条件下。",
+              "ko": "재봉 영역에 선명한 조명을 제공하여 특히 저조도 조건에서 더 나은 가시성과 정밀도를 보장합니다."
+            },
+            "image": "feature1D3.png"
+          },
+          {
+            "title": {
+              "en": "One-Step Switch",
+              "cn": "一步切换",
+              "ko": "원스텝 스위치"
+            },
+            "description": {
+              "en": "Simplifies machine operation by allowing users to switch between functions seamlessly with a single control.",
+              "cn": "允许用户通过单一控制在功能之间无缝切换，从而简化机器操作。",
+              "ko": "사용자가 단일 제어로 기능 간을 원활하게 전환할 수 있도록 하여 기계 작동을 단순화합니다."
+            },
+            "image": "feature1D4.png"
+          },
+          {
+            "title": {
+              "en": "Needle Positioning System",
+              "cn": "针定位系统",
+              "ko": "바늘 포지셔닝 시스템"
+            },
+            "description": {
+              "en": "Enables precise control over the needle's position, allowing it to stop in the up or down position as needed, which is particularly useful for pivoting fabric or detailed stitching.",
+              "cn": "能够精确控制针的位置，使其根据需要停止在向上或向下的位置，这对于旋转织物或详细缝合特别有用。",
+              "ko": "바늘의 위치를 ​​정밀하게 제어할 수 있어 필요에 따라 위 또는 아래 위치에서 멈출 수 있습니다. 이는 특히 천을 회전시키거나 세밀한 바느질에 유용합니다."
+            }
+          }
+
+        ]
+      },
+
+      {
+        "modelNames": ["GS 8420/8450"],
+        "content": [
+          {
+            "title": {
+              "en": "Types",
+              "cn": "类型",
+              "ko": "유형"
+            },
+            "description": {
+              "en": "8420 small hook fixed needles, 8450 small hook disengageable needles",
+              "cn": "8420小钩固定针，8450小钩可分离针",
+              "ko": "8420 작은 후크 고정 바늘, 8450 작은 후크 분리 바늘"
+            },
+            "image": "featureA1.png"
+          },
+          {
+            "title": {
+              "en": "Auto Cornering",
+              "cn": "自动转角",
+              "ko": "자동 코너링"
+            },
+            "description": {
+              "en": "After the manual release of the needle, the machine sews the number of stitches set on the display with only 1 needle and stops automatically to allow us to turn the work. It is now possible to resume sewing with the pedal, the machine will automatically lower the second needle after making the preset number of stitches with a single needle.",
+              "cn": "手动释放针头后，机器用一根针缝制显示屏上设置的针数，然后自动停止，让我们转动工作。现在可以用脚踏板恢复缝纫，机器将在用一根针缝制预设数量的针后自动降低第二根针。",
+              "ko": "수동으로 바늘을 해제한 후, 기계는 디스플레이에 설정된 바늘 수를 단일 바늘로 봉제하고 자동으로 멈춰 작업을 돌릴 수 있게 합니다. 이제 페달로 봉제를 재개할 수 있으며, 기계는 단일 바늘로 설정된 바늘 수를 만든 후 자동으로 두 번째 바늘을 내립니다."
+            },
+            "image": "featureA2.png"
+          },
+          {
+            "title": {
+              "en": "Electro-Pneumatic Release",
+              "cn": "电动气动释放",
+              "ko": "전자-공압 릴리스"
+            },
+            "description": {
+              "en": "Through this new mechanism for disengaging the needles controlled by solenoid valves, the release of the needle is faster and safer even at high speeds, unlike the mechanical lever.(Optional)",
+              "cn": "通过这种由电磁阀控制的新机制，针的释放速度更快，更安全，即使在高速下也是如此，不像机械杠杆那样。(可选)",
+              "ko": "솔레노이드 밸브로 제어되는 바늘 분리용 이 새로운 메커니즘을 통해 바늘의 해제는 고속에서도 더 빠르고 안전합니다. 기계적 레버와는 다릅니다. (선택 사항)"
+            },
+            "image": "featureA3.png"
+          },
+          {
+            "title": {
+              "en": "Short Thread",
+              "cn": "短线",
+              "ko": "짧은 실"
+            },
+            "description": {
+              "en": "The thread trimmer cuts the thread within 3 mm, automatic stitch closure to prevent thread loosening, no need to cut the remaining thread, saving time and cost.",
+              "cn": "线刀修剪线头在3毫米以内，自动针脚闭合防止线头松动，无需剪断剩余线头，节省时间和成本。",
+              "ko": "실 트리머는 3mm 이내에서 실을 자르고, 실이 풀리지 않도록 자동으로 바느질을 마감하여 남은 실을 자를 필요가 없으며 시간과 비용을 절약합니다."
+            },
+            "image": "featureA4.png"
+          },
+          {
+            "title": {
+              "en": "Integrated Footlifter",
+              "cn": "集成脚提升器",
+              "ko": "통합 풋 리프터"
+            },
+            "description": {
+              "en": "In addition to the thread trimmer, bartack and thread wiper devices, the automatic presser foot lifter is integrated into the body of the machine, making it safe, quiet and beautiful to look at.",
+              "cn": "除了线刀、钉扣和擦线装置，自动压脚提升器集成在机器机身内，使其安全、安静且美观。",
+              "ko": "실 트리머, 바택 및 실 와이퍼 장치 외에도 자동 프레서 풋 리프터가 기계 본체에 통합되어 안전하고 조용하며 아름다운 외관을 갖추고 있습니다."
+            },
+            "image": "featureA5.png"
+          }
+        ]
+      },
+      {
+        "modelNames": ["GS 8420D/8450D1/3/4"],
+        "content": [
+          {
+            "title": {
+              "en": "Long-Term Durability and Smooth Operation",
+              "cn": "长期耐用性和顺畅操作",
+              "ko": "장기 내구성 및 원활한 작동"
+            },
+            "description": {
+              "en": "The advanced sewing machine is engineered with several key features essential for optimal performance. The stepper dual drive system ensures unparalleled precision in needle and fabric movement, allowing for exact stitching and enhanced control. The integrated oil tank provides essential lubrication, significantly reducing wear and tear on moving parts and ensuring long-term durability and smooth operation. The sealing mechanism is designed to prevent any leaks, maintaining the machine’s internal integrity and preventing oil spills.",
+              "cn": "高级缝纫机采用多个关键功能设计，确保最佳性能。步进双驱动系统确保针和面料移动的无与伦比的精度，允许精确缝合和增强控制。集成油箱提供必要的润滑，大大减少运动部件的磨损，确保长期耐用和顺畅操作。密封机制旨在防止任何泄漏，保持机器内部完整性并防止漏油。",
+              "ko": "고급 재봉틀은 최적의 성능을 위해 필수적인 여러 가지 주요 기능으로 설계되었습니다. 스테퍼 듀얼 드라이브 시스템은 바늘과 원단 움직임의 탁월한 정밀성을 보장하여 정확한 바느질과 향상된 제어를 가능하게 합니다. 통합 오일 탱크는 필수적인 윤활을 제공하여 움직이는 부품의 마모를 크게 줄이고 장기적인 내구성과 원활한 작동을 보장합니다. 밀봉 메커니즘은 누출을 방지하도록 설계되어 기계의 내부 무결성을 유지하고 오일 유출을 방지합니다."
+            },
+            "image": "featureB1.png"
+          },
+          {
+            "title": {
+              "en": "Straight knife system",
+              "cn": "直刀系统",
+              "ko": "스트레이트 나이프 시스템"
+            },
+            "description": {
+              "en": "Straight knife thread trimming mechanism, stable thread trimming.",
+              "cn": "直刀线修剪机构，稳定的线修剪。",
+              "ko": "스트레이트 나이프 실 트리밍 메커니즘, 안정적인 실 트리밍."
+            },
+            "image": "featureB2.png"
+          }
+        ]
+      },
+
+
+            {
+        "modelNames": ["GS D6/D6X","GS 5200D"],
+        "content": [
+          {
+            "title": {
+              "en": "New Generation Stepping Motor",
+              "cn": "新一代步进电机",
+              "ko": "차세대 스테핑 모터"
+            },
+            "description": {
+              "en": "Provides precise control over sewing operations, resulting in accurate and consistent stitching.",
+              "cn": "提供对缝纫操作的精确控制，从而实现准确且一致的缝纫。",
+              "ko": "재봉 작업을 정밀하게 제어하여 정확하고 일관된 재봉이 가능합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Fabric Detection Technology",
+              "cn": "织物检测技术",
+              "ko": "원단 감지 기술"
+            },
+            "description": {
+              "en": "Automatically detects fabric thickness and adjusts the machine's settings accordingly, ensuring optimal stitch quality across various materials.",
+              "cn": "自动检测织物厚度并相应调整机器设置，确保各种材料的最佳缝迹质量。",
+              "ko": "원단 두께를 자동으로 감지하고 그에 따라 기계 설정을 조정하여 다양한 소재에 걸쳐 최적의 스티치 품질을 보장합니다."
+            },
+            "image": "featureC10.png"
+          },
+
+          {
+            "title": {
+              "en": "Single Knife System",
+              "cn": "单刀系统",
+              "ko": "단일 칼 시스템"
+            },
+            "description": {
+              "en": " Ensures clean and efficient thread trimming, contributing to a tidy sewing finish.",
+              "cn": "确保干净、高效的剪线，有助于实现整洁的缝纫效果。",
+              "ko": "깨끗하고 효율적인 실사절을 보장하여 깔끔한 재봉 마무리에 기여합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Electronic Thread Trimmer",
+              "cn": "电子剪线器",
+              "ko": "전자사절기"
+            },
+            "description": {
+              "en": " Offers precise and automated thread cutting, enhancing sewing efficiency.",
+              "cn": "提供精确和自动化的剪线，提高缝纫效率。",
+              "ko": "정밀하고 자동화된 실 절단 기능을 제공하여 재봉 효율성을 향상시킵니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Electronic Back-Tack Function",
+              "cn": "电子倒缝功能",
+              "ko": "전자 백택 기능"
+            },
+            "description": {
+              "en": "Automates the process of reinforcing stitches at the beginning and end of seams, ensuring stitch durability.",
+              "cn": "自动执行接缝开头和结尾处的加固针迹过程，确保针迹耐用性。",
+              "ko": "솔기 시작 부분과 끝 부분의 스티치 보강 공정을 자동화하여 스티치 내구성을 보장합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Electronic Stitch Programming",
+              "cn": "电子缝纫编程",
+              "ko": "전자 스티치 프로그래밍"
+            },
+            "description": {
+              "en": " Allows customization of stitch patterns through electronic controls, providing flexibility for various sewing needs",
+              "cn": "允许通过电子控制定制针迹图案，为各种缝纫需求提供灵活性",
+              "ko": "전자 제어를 통해 스티치 패턴을 맞춤화할 수 있어 다양한 재봉 요구 사항에 유연성을 제공합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Electronic Presser Foot Lifter",
+              "cn": "电子抬压脚装置",
+              "ko": "전자 노루발 리프터"
+            },
+            "description": {
+              "en": "Facilitates automatic lifting of the presser foot, improving workflow and reducing manual tasks.",
+              "cn": "允有助于自动提升压脚，改善工作流程并减少手动任务。",
+              "ko": "노루발의 자동 리프팅을 촉진하여 작업 흐름을 개선하고 수동 작업을 줄입니다."
+            }
+          }
+        ]
+      },
+
+
+      {
+        "modelNames": ["GS S6/UT/EUT", "GS S3"],
+        "content": [
+
+
+          {
+            "title": {
+              "en": "Acceleration And Deceleration",
+              "cn": "加速和减速",
+              "ko": "가속 및 감속"
+            },
+            "description": {
+              "en": "Response increased by 14.3%: acceleration from 0 to 5500rpm in 100ms; deceleration from 5500rpm to 0 in 180ms.",
+              "cn": "响应速度提高14.3%：100毫秒内从0加速到5500rpm；180毫秒内从5500rpm减速到0。",
+              "ko": "응답이 14.3% 증가: 100ms 내에 0에서 5500rpm으로 가속; 180ms 내에 5500rpm에서 0으로 감속."
+            },
+            "image": "featureD3.png"
+          },
+          {
+            "title": {
+              "en": "Three Sewing Modes",
+              "cn": "三种缝纫模式",
+              "ko": "세 가지 봉제 모드"
+            },
+            "description": {
+              "en": "Manual mode with full use of the pedal, semi-automatic with the use of the pedal for sewing but cutting and presser foot lift are automatic thanks to the photocells and finally automatic where the machine works only with the photocells.",
+              "cn": "手动模式完全使用踏板，半自动使用踏板进行缝纫，但剪线和压脚提升是自动的，这要归功于光电池，最后全自动模式下机器仅通过光电池工作。",
+              "ko": "페달을 완전히 사용하는 수동 모드, 페달을 사용하여 봉제하는 반자동 모드이지만 커팅 및 프레서 풋 리프트는 광전지 덕분에 자동이며, 마지막으로 기계가 광전지로만 작동하는 자동 모드입니다."
+            },
+            "image": "featureD4.png"
+          },
+          {
+            "title": {
+              "en": "Wide Adaptability",
+              "cn": "广泛的适应性",
+              "ko": "넓은 적응성"
+            },
+            "description": {
+              "en": "The double feed of the feed dog facilitates the processing of different types of material.",
+              "cn": "送布牙的双重送料便于处理不同类型的材料。",
+              "ko": "피드 도그의 이중 피드는 다양한 종류의 재료 처리를 용이하게 합니다."
+            },
+            "image": "featureD5.png"
+          },
+          {
+            "title": {
+              "en": "Mesh Fabric Mode",
+              "cn": "网布模式",
+              "ko": "메시 패브릭 모드"
+            },
+            "description": {
+              "en": "Avoid starting the seam when the photocells are covered by very thin or transparent material such as tulle and organza, guaranteeing a perfect seam.",
+              "cn": "当光电池被非常薄或透明的材料（如薄纱和欧根纱）覆盖时，避免开始缝合，确保完美缝合。",
+              "ko": "광전지가 튤 및 오간자와 같은 매우 얇거나 투명한 재료로 덮여 있을 때 솔기를 시작하지 않아 완벽한 솔기를 보장합니다."
+            },
+            "image": "featureD6.png"
+          }
+        ]
+      },
+
+      {
+        "modelNames": ["GS M7"],
+        "content": [
+          {
+            "title": {
+              "en": "Three Modes Of Operation",
+              "ko": "작동의 세 가지 모드",
+              "cn": "三种操作模式"
+            },
+            "description": {
+              "en": "Select the type of fabric between conventional (B), with irregular cut edges (C) and mesh such as organza and tulle (BS), the machine will adapt the cutting function so as not to spoil the work.",
+              "ko": "일반 (B), 불규칙한 절단 가장자리 (C) 및 메쉬와 같은 오간자 및 튤 (BS) 사이에서 원단 유형을 선택하면 기계가 작업을 망치지 않도록 절단 기능을 조정합니다.",
+              "cn": "在传统（B）、不规则切割边缘（C）和网格如欧根纱和薄纱（BS）之间选择布料类型，机器将调整切割功能以免破坏工作。"
+            },
+            "image": "featureE1.png"
+          },
+          {
+            "title": {
+              "en": "Direct Drive Motor",
+              "ko": "직접 구동 모터",
+              "cn": "直接驱动电机"
+            },
+            "description": {
+              "en": "The single shaft structure reduces vibrations by increasing stability, in fact it allows to reach 6000rpm of speed while keeping the noise level below 81dB.",
+              "ko": "단일 샤프트 구조는 안정성을 증가시켜 진동을 줄이며, 사실 소음 수준을 81dB 이하로 유지하면서 6000rpm의 속도에 도달할 수 있습니다.",
+              "cn": "单轴结构通过增加稳定性来减少振动，实际上它允许达到6000转/分钟的速度，同时将噪音水平保持在81dB以下。"
+            },
+            "image": "featureE2.png"
+          },
+          {
+            "title": {
+              "en": "High Speed",
+              "ko": "고속",
+              "cn": "高速"
+            },
+            "description": {
+              "en": "Unleash the power of the M7 sewing machine with a phenomenal maximum speed of 6000 RPM, designed for professionals who demand efficiency and precision in every stitch. This advanced machine ensures smooth and consistent performance, allowing you to complete your projects faster without compromising on quality. Whether you’re working on intricate designs or heavy-duty fabrics, the M7 provides the reliability and speed you need to excel in your craft. Upgrade your sewing experience with the cutting-edge technology of the M7.",
+              "ko": "매 스티치에서 효율성과 정밀성을 요구하는 전문가를 위해 설계된 최대 속도 6000 RPM의 놀라운 M7 재봉틀의 힘을 발휘하십시오. 이 고급 기계는 매끄럽고 일관된 성능을 보장하여 품질을 손상시키지 않고 프로젝트를 더 빠르게 완료할 수 있도록 합니다. 복잡한 디자인이나 헤비듀티 직물을 작업하든 관계없이 M7은 당신의 기술에서 뛰어날 수 있는 신뢰성과 속도를 제공합니다. M7의 최첨단 기술로 재봉 경험을 업그레이드하십시오.",
+              "cn": "以惊人的最高速度6000转/分钟释放M7缝纫机的力量，为每一针都需要效率和精度的专业人士而设计。这台先进的机器确保平稳和一致的性能，使您能够更快地完成项目而不会影响质量。无论您是在处理复杂的设计还是重型面料，M7都能提供您在工艺中脱颖而出的可靠性和速度。使用M7的尖端技术升级您的缝纫体验。"
+            },
+            "image": "featureE3.png"
+          },
+          {
+            "title": {
+              "en": "High Performance",
+              "ko": "고성능",
+              "cn": "高性能"
+            },
+            "description": {
+              "en": "Step into the future of sewing with the M7, engineered to deliver a maximum speed of 6000 RPM for unparalleled efficiency and precision. Perfect for high-volume production, the M7 ensures your projects are completed swiftly and flawlessly. With its advanced start sewing acceleration, the M7 reaches top speeds in record time, while its brake deceleration technology provides precise control and quick stops, outperforming other machines on the market. Elevate your sewing capabilities with the M7’s superior performance and reliability, making it the ultimate choice for professionals.",
+              "ko": "비할 데 없는 효율성과 정밀성을 제공하기 위해 최대 속도 6000 RPM으로 설계된 M7으로 재봉의 미래에 발을 들이십시오. 대량 생산에 완벽한 M7은 프로젝트를 신속하고 완벽하게 완료할 수 있도록 합니다. 고급 시작 바느질 가속 기능을 갖춘 M7은 기록적인 시간 내에 최고 속도에 도달하며, 브레이크 감속 기술은 정밀한 제어와 빠른 정지를 제공하여 시장의 다른 기계를 능가합니다. M7의 뛰어난 성능과 신뢰성으로 재봉 능력을 향상시켜 전문가의 궁극적인 선택이 되도록 합니다.",
+              "cn": "迈入缝纫的未来，M7设计了最高速度为6000 RPM，以无与伦比的效率和精度提供服务。非常适合大批量生产，M7确保您的项目快速且完美地完成。凭借其先进的启动缝纫加速功能，M7在创纪录的时间内达到最高速度，而其制动减速技术则提供精确控制和快速停止，性能优于市场上的其他机器。通过M7的卓越性能和可靠性，提升您的缝纫能力，使其成为专业人士的最终选择。"
+            },
+            "image": "featureE4.png"
+          }
+        ]
+      },
+
+      {
+        "modelNames": ["GS 438GT", "GS 430GT-02/03/06"],
+        "content": [
+          {
+            "title": {
+              "en": "6x5cm Field",
+              "cn": "6x5厘米领域",
+              "ko": "6x5cm 필드"
+            },
+            "description": {
+              "en": "This subclass is a small 60x50mm field machine, design your stitching pattern on board machine or from PC. Suitable for elastic bands (GP) or for labels, bags, shoes, decorative stitches (GS).",
+              "cn": "此子类是一个小型60x50毫米领域机器，可以在机器上或通过PC设计您的缝纫图案。适用于弹性带（GP）或标签、袋子、鞋子、装饰缝（GS）。",
+              "ko": "이 하위 클래스는 작은 60x50mm 필드 기계로, 기계나 PC에서 스티치 패턴을 디자인할 수 있습니다. 탄성 밴드(GP) 또는 라벨, 가방, 신발, 장식 스티치(GS)에 적합합니다."
+            },
+            "image": "featureF1.png"
+          },
+          {
+            "title": {
+              "en": "Reinforcement Seams And Fishing Nets (GN)",
+              "cn": "加固缝和渔网 (GN)",
+              "ko": "보강 솔기 및 어망 (GN)"
+            },
+            "description": {
+              "en": "Reinforced stitching on high-strength products such as bags and fishing nets can be easily done.",
+              "cn": "可以轻松完成在高强度产品如袋子和渔网上的加固缝合。",
+              "ko": "가방 및 어망과 같은 고강도 제품에 대한 보강 바느질을 쉽게 할 수 있습니다."
+            },
+            "image": "featureF2.png"
+          },
+          {
+            "title": {
+              "en": "Robot Automatic Loader (GR)",
+              "cn": "机器人自动装载机 (GR)",
+              "ko": "로봇 자동 로더 (GR)"
+            },
+            "description": {
+              "en": "This machine, with automatic button feeder (robot), increases efficiency by 180% compared to manual work, saving labor and efficiency.",
+              "cn": "这台机器配有自动按钮进料器（机器人），与手工工作相比效率提高了180%，节省了劳动力和效率。",
+              "ko": "이 기계는 자동 버튼 공급기(로봇)가 장착되어 있어 수작업에 비해 효율이 180% 향상되어 노동력과 효율성을 절약할 수 있습니다."
+            },
+            "image": "featureF3.png"
+          },
+          {
+            "title": {
+              "en": "Chaincutter Wasted Suction",
+              "cn": "链式切割废料吸力",
+              "ko": "체인커터 낭비 흡입"
+            },
+            "description": {
+              "en": "This sub-class machine allows the fastening of the re-stitching seams of hems and sleeves, by bartacking the chain stitch and cutting the excess chain at the same time.",
+              "cn": "这台子类机器可以通过打结链缝和同时切割多余的链条来固定下摆和袖子的重新缝合。",
+              "ko": "이 하위 클래스 기계는 체인 스티치를 바택하고 동시에 여분의 체인을 자르므로 밑단과 소매의 재봉 솔기를 고정할 수 있습니다."
+            },
+            "image": "featureF4.png"
+          },
+          {
+            "title": {
+              "en": "Shank Buttons Clamp",
+              "cn": "钉柄纽扣夹具",
+              "ko": "샹크 버튼 클램프"
+            },
+            "description": {
+              "en": "On this model it is possible to mount the clamp to attach the shank buttons.",
+              "cn": "在此型号上可以安装夹具以固定钉柄纽扣。",
+              "ko": "이 모델에서는 샹크 버튼을 부착할 수 있는 클램프를 장착할 수 있습니다."
+            },
+            "image": "featureF5.png"
+          }
+        ]
+      },
+
+          {
+            "modelNames": ["GS 927D/927"],
+            "content": [
+              {
+                "title": {
+                  "en": "Wide Range Of Applications",
+                  "cn": "广泛的应用范围",
+                  "ko": "광범위한 응용 프로그램"
+                },
+                "description": {
+                  "en": "This series of feed of the arm machines are used for sewing various products such as denim, shirts and Raincoats.",
+                  "cn": "这一系列的臂式送料机用于缝制各种产品，如牛仔布、衬衫和雨衣。",
+                  "ko": "이 시리즈의 팔 공급 기계는 데님, 셔츠 및 레인코트와 같은 다양한 제품을 봉제하는 데 사용됩니다."
+                },
+                "image": "featureG1.png"
+              },
+              {
+                "title": {
+                  "en": "Stitch Adjustment",
+                  "cn": "针脚调整",
+                  "ko": "스티치 조정"
+                },
+                "description": {
+                  "en": "Push button adjustment can flexibly change the stitch length of the machine to suit a variety of needs.",
+                  "cn": "按钮调节可以灵活地改变机器的针脚长度，以满足各种需求。",
+                  "ko": "버튼 조정으로 다양한 요구에 맞게 기계의 스티치 길이를 유연하게 변경할 수 있습니다."
+                },
+                "image": "featureG2.png"
+              },
+              {
+                "title": {
+                  "en": "Column Stand",
+                  "cn": "柱式支架",
+                  "ko": "기둥 스탠드"
+                },
+                "description": {
+                  "en": "This type of stand is convenient to use for these processes (it could be optional).",
+                  "cn": "这种类型的支架在这些过程中使用方便（它可能是可选的）。",
+                  "ko": "이 유형의 스탠드는 이러한 공정에 사용하기 편리합니다(선택 사항일 수 있음)."
+                },
+                "image": "featureG3.png"
+              },
+              {
+                "title": {
+                  "en": "Types Of Pullers",
+                  "cn": "拉力器的类型",
+                  "ko": "풀러의 종류"
+                },
+                "description": {
+                  "en": "The PL device is a motorized and incorporated puller. The PS device is an external puller, driven by a timing belt.",
+                  "cn": "PL装置是电动一体式拉力器。PS装置是由同步带驱动的外部拉力器。",
+                  "ko": "PL 장치는 모터가 장착된 일체형 풀러입니다. PS 장치는 타이밍 벨트로 구동되는 외부 풀러입니다."
+                },
+                "image": "featureG4.png"
+              },
+              {
+                "title": {
+                  "en": "Efficient Puller",
+                  "cn": "高效拉力器",
+                  "ko": "효율적인 풀러"
+                },
+                "description": {
+                  "en": "The oil-lubricated rear puller can be used to make feeding lighter and easier.",
+                  "cn": "油润滑的后拉力器可用于使送料更轻松、更容易。",
+                  "ko": "오일 윤활 리어 풀러는 피딩을 더 가볍고 쉽게 만들 수 있습니다."
+                },
+                "image": "featureG5.png"
+              }
+            ]
+          }
+    ]
+  }

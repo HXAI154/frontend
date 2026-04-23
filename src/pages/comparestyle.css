@@ -1,0 +1,29 @@
+.compare-container {
+    padding: 24px;
+    background-color: #fff;
+}
+
+.compare-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.compare-title {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.clear-button {
+    background-color: #ff0000;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.clear-button:hover {
+    background-color: #cc0000;
+}
